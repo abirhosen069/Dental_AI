@@ -1,0 +1,9 @@
+gradio
+ultralytics
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+reportlab
+openai
